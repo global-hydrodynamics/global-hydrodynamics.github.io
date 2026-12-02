@@ -37,7 +37,7 @@ For general inquiries, please use the contact information on the [Join Us]({{ si
 <div class="col-sm-6 clearfix">
   <img src="{{ site.url }}{{ site.baseurl }}/images/teampic/{{ member.photo }}" class="img-responsive" width="25%" style="float: left; margin-right: 12px;" />
   <h4 style="margin-top: 0;">{{ member.name }} : {{ member.native }}</h4>
-  <i>{{ member.info }} ({{ member.duration }})<br>mail: {{ member.email }}</i>
+  <i>{{ member.info }} ({{ member.duration }})<br>{{ member.email }}</i>
 
   <ul style="overflow: hidden; margin-top: 8px;">
 
