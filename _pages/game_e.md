@@ -202,20 +202,31 @@ Note: This paper is based on the initial version v1.0.
 <p> &nbsp; </p>
 <p> &nbsp; </p>
 
-### Using the Game for Education/Research, etc.
+### Using SplashTune for Education, Research, and Other Purposes
 
 <img src="{{ site.url }}{{ site.baseurl }}/images/scratch/Scratch_fig06.jpg" width="35%"/>
 
-The **SplashTune** rainfall-runoff modeling game is released under the Creative Commons: [CC-BY 4.0](https://creativecommons.org/licenses/by/4.0/) license and can be freely used. Below are some simple guidelines:
+The SplashTune rainfall-runoff modeling game is released under the Creative Commons CC BY-SA 4.0 license. It may be freely used for educational, research, and commercial purposes with proper attribution. However, adapted versions must generally be distributed under the same license.
 
-- If you want to use **SplashTune** for school education or university open campus events, feel free to use it with proper attribution. While not mandatory, it would be appreciated if you could inform us via email when using it.
-  * Attribution method: Explicitly state that the game is "Developed by Yamazaki Laboratory, Institute of Industrial Science, The University of Tokyo". If possible, include the webpage information "UTokyo-IIS Yamazaki Lab: [{{ site.url }}{{ site.baseurl }}/game_e/]({{ site.url }}{{ site.baseurl }}/game_e/)."
-- If you plan to conduct research activities using **SplashTune**, such as demonstrating educational effectiveness , please contact us by email in advance. (We welcome collaborative research.)
-- If you wish to develop educational tools or research tools based on **SplashTune**, please consult with us via email. (We are looking for collaborators and partners for joint development.)
+Educational use (school classes, university open campus events, etc.)
+SplashTune may be freely used with proper attribution.
+Suggested attribution: "Developed by Yamazaki Laboratory, Institute of Industrial Science, The University of Tokyo."
+If possible, please include a link to [the SplashTune webpage]({{ site.url }}{{ site.baseurl }}/game_e/).
 
-For any inquiries regarding **SplashTune** rainfall-runoff modeling game, including the ones mentioned above, please contact Professor Yamazaki by email.
+Research use (e.g., evaluating educational effectiveness)
+SplashTune may be freely used for research. We would appreciate being informed in advance, and we welcome opportunities for collaborative research.
 
-*Dai Yamazaki (Associate Professor, Institute of Industrial Science, University of Tokyo) <br>
-Email: yamadai [at] iis.u-tokyo.ac.jp*
+Modification and redistribution of educational or research tools
+You are free to modify SplashTune. However, if you distribute an adapted version, you must generally release it under the same CC BY-SA 4.0 license.
+
+Commercial use and alternative licensing
+Commercial use is also permitted, but certain license conditions apply, particularly when distributing modified educational materials. If you would like clarification about the licensing conditions or wish to use SplashTune under a different license, please feel free to contact us.
+
+Note: The older versions (SplashTune v1.x) were released under the CC BY 4.0 license.
+
+For inquiries about SplashTune, including possible collaborations and licensing arrangements, please contact:
+
+Dai Yamazaki (Associate Professor, Institute of Industrial Science, The University of Tokyo)
+Email: yamadai [at] g.ecc.u-tokyo.ac.jp
 
 <p> &nbsp; </p>
