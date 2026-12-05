@@ -726,14 +726,24 @@
 ######################################################################################
 ### Collaboration work ###
 
-- ID: C90)
+- ID: C91)
   title: "SWOT, Empiricism, and River Modeling"
   image:
   authors: "Colin J. Gleason, Paul D. Bates, Michael T. Durand, Dongmei Feng, Augusto Getirana, Peirong Lin, Hind Oubanas, Tamlin M. Pavelsky, Chaopeng Shen, Laurence C. Smith, Jida Wang, Dai Yamazaki, Yuan Yang, Heejin An, Fiona B. Bennitt, Stephen J. Chuter, Chenqi Fang, Jonathan A. Flores, Elisa Friedmann, Sreelekha Jarugula, Haoyu Ji, Theodore Langhorst, Di Long, Dung T. Vu, Ziyun Yin, George H. Allen, Konstantinos M. Andreadis, Sylvain Biancamaria, Casey M. Brown, Cédric H. David, Ming Pan, Jeffrey C. Neal, Stephen P. Coss, Merritt E. Harlan, Peyman Saemian, Travis T. Simmons, Nikki Tebaldi, M. J. Tourian"
   description:
   link:
     url: https://doi.org/10.1029/2026GL124323
-    display: "Geophysical Research Letters, Published Online 24 August 2026, DOI: 10.1029/2026GL124323"
+    display: "Geophysical Research Letters, vol.53, e2026GL124323, 2026, DOI: 10.1029/2026GL124323"
+  highlight: 0
+  dlab: 0
+  news2:
+
+- ID: C90)
+  title: "Future flood risk concentration for residents near small rivers across the USA"
+  authors: "Ruijie Jiang, Hui Lu, Deliang Chen, Kun Yang, Dai Yamazaki, Hiroshi Cho, Gang Zhao, Jiahua Wei, Fuqiang Tian, Dabo Guan"
+  link:
+    url: https://doi.org/10.1038/s41893-026-01896-7
+    display: "Nature Sustainability, 9, 1558-1568, 2026, DOI: 10.1038/s41893-026-01896-7"
   highlight: 0
   dlab: 0
   news2:
